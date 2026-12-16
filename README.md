@@ -4,7 +4,7 @@ Business Analytics student at **Universidad Autónoma de Madrid** (bilingual deg
 
 ## 🛠️ Tools
 - **Programming:** Python (pandas, NumPY, matplotlib), SQL, R
-- **Data & BI:** Power BI, Excel
+- **Data & BI:** Power BI, Tableau, Excel
 - **Languages:** Spanish (native), English (C1 Advanced, Cambridge), French (basic)
 
 ## 📫 Contact
